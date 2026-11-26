@@ -3,184 +3,94 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sri Charan Gardasu | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <meta name="theme-color" content="#10131a">
+    <meta name="description" content="Sri Charan Gardasu is a computer science graduate building full-stack applications and AI-powered tools.">
+    <title>Sri Charan Gardasu | Software Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <header>
-        <nav class="container">
-            <div class="logo">Sri Charan<span>.</span></div>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#certifications">Certifications</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+    <header class="site-header">
+        <nav class="container nav" aria-label="Main navigation">
+            <a class="logo" href="#home" aria-label="Sri Charan home">SC<span>.</span></a>
+            <div class="nav-links">
+                <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a>
+            </div>
+            <a class="nav-contact" href="#contact">Let’s talk <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
         </nav>
     </header>
 
-    <section id="hero" class="container reveal">
-        <div class="hero-content">
-            <div class="hero-image-wrapper">
-                <div class="image-glow"></div>
-                <img src="IMG_9692.PNG" alt="Sri Charan Gardasu" class="profile-photo">
-            </div>
-            <div class="hero-text-wrapper">
-                <span class="greeting">Hello, I'm</span>
-                <h1 class="name">Sri Charan Gardasu</h1>
-                <h2 class="title">Software Engineer</h2>
-                <p class="summary">Entry-level Computer Science student, seeking a software engineering role to apply strong programming skills in Java, Python, and problem-solving in a collaborative and growth-oriented environment.</p>
-                <div class="social-links">
-                    <a href="https://linkedin.com/in/" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-                    <a href="https://github.com/Sricharangardas" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+    <main>
+        <section id="home" class="hero container">
+            <div class="hero-copy reveal">
+                <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE ENGINEER · AI &amp; ML</p>
+                <h1>Building useful<br><span class="accent-text">things with code.</span></h1>
+                <p class="hero-summary">I’m Sri Charan, a software engineer focused on full-stack development and practical AI. I enjoy turning complex ideas into clear, dependable products.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">Explore my work <i class="fa-solid fa-arrow-down"></i></a>
+                    <a class="button button-quiet" href="mailto:sricharangardas65@gmail.com">Get in touch <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                 </div>
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">View Projects</a>
-                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                <div class="social-links" aria-label="Social links">
+                    <a href="https://github.com/Sricharangardas" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i><span>GitHub</span></a>
+                    <span class="social-divider"></span><a href="mailto:sricharangardas65@gmail.com"><i class="fa-regular fa-envelope"></i><span>Email</span></a>
                 </div>
             </div>
-        </div>
-    </section>
+            <div class="hero-visual reveal" aria-label="Portrait of Sri Charan Gardasu">
+                <div class="visual-grid"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+                <div class="portrait-frame"><img src="IMG_9692.PNG" alt="Sri Charan Gardasu" class="profile-photo"></div>
+                <div class="floating-note"><span class="note-mark">✳</span><span>Curious by nature.<br><strong>Builder by choice.</strong></span></div>
+                <span class="visual-index">01 / 05</span>
+            </div>
+            <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+        </section>
 
-    <section id="skills" class="bg-light">
-        <div class="container reveal">
-            <h2 class="section-title">Technical Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-card" data-tilt data-tilt-max="5" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.2">
-                    <div class="icon-wrapper"><i class="fa-solid fa-code"></i></div>
-                    <h3>Programming</h3>
-                    <p>Java, Python, C++</p>
-                </div>
-                <div class="skill-card" data-tilt data-tilt-max="5" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.2">
-                    <div class="icon-wrapper"><i class="fa-solid fa-globe"></i></div>
-                    <h3>Web Technologies</h3>
-                    <p>Node.js, HTML, CSS, JavaScript</p>
-                </div>
-                <div class="skill-card" data-tilt data-tilt-max="5" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.2">
-                    <div class="icon-wrapper"><i class="fa-solid fa-database"></i></div>
-                    <h3>Databases & Tools</h3>
-                    <p>MySQL, Git, GitHub, VS Code, Eclipse</p>
+        <section id="about" class="section section-paper">
+            <div class="container about-layout reveal">
+                <div><p class="eyebrow">01 — ABOUT</p><h2 class="section-heading">Good software starts<br>with <span class="accent-text">good questions.</span></h2></div>
+                <div class="about-copy"><p>I’m a Computer Science Engineering graduate from ACE Engineering College, with a focus on AI &amp; ML. My work spans backend APIs, responsive interfaces, and AI-powered workflows.</p><p>I care about understanding the problem, writing maintainable code, and working well with the people building alongside me.</p>
+                    <div class="education-card"><span class="meta-label">EDUCATION</span><div><strong>B.Tech, Computer Science Engineering (AI &amp; ML)</strong><span>ACE Engineering College · 2022–2026</span></div><b class="grade">8.03 <small>CGPA</small></b></div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="projects" class="container reveal">
-        <h2 class="section-title">Featured Projects</h2>
-        
-        <div class="carousel-wrapper">
-            <button class="carousel-btn prev-btn"><i class="fa-solid fa-arrow-left"></i></button>
-            
-            <div class="carousel-track">
-                <div class="project-card" data-tilt data-tilt-max="2" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.1">
-                    <div class="project-content">
-                        <h3>Q-BERT: Quantum Transformer</h3>
-                        <p>Built an AI-based system leveraging transformer models for encrypted text analysis. Designed an end-to-end NLP pipeline and a Flask-based web interface for real-time interaction.</p>
-                        <div class="tech-stack">
-                            <span>Python</span><span>NLP</span><span>Flask</span>
-                        </div>
-                        <a href="https://github.com/Sricharangardas/QuCrypt-NLP" target="_blank" class="project-link">View Repository <i class="fa-solid fa-arrow-right"></i></a>
+        <section id="experience" class="section section-dark">
+            <div class="container reveal"><div class="section-top"><div><p class="eyebrow">02 — EXPERIENCE</p><h2 class="section-heading">Learning by <span class="accent-text">building.</span></h2></div><span class="section-count">01 ROLE</span></div>
+                <article class="experience-card"><div class="experience-date">2026 — PRESENT</div><div class="experience-main"><h3>AI/ML Intern <span>@ AidenAI Technologies</span></h3><p>Contributing to an AI code assistant built around an agentic coding harness and retrieval-augmented generation. Working across the pipeline—from code parsing and semantic chunking to embeddings, vector storage, retrieval, and LLM responses—with a focus on testing, documentation, and code reviews.</p><div class="tag-list"><span>Agentic AI</span><span>RAG</span><span>Embeddings</span><span>Python</span></div></div><span class="experience-icon"><i class="fa-solid fa-arrow-up-right-dots"></i></span></article>
+            </div>
+        </section>
 
-                    </div>
+        <section id="projects" class="section section-paper">
+            <div class="container reveal"><div class="section-top"><div><p class="eyebrow">03 — SELECTED WORK</p><h2 class="section-heading">A few things I’ve <span class="accent-text">made.</span></h2></div><span class="section-count">03 PROJECTS</span></div>
+                <div class="project-list">
+                    <article class="project-card project-featured"><div class="project-number">01</div><div class="project-body"><div class="project-heading"><h3>ScoreSnap AI</h3><span class="project-type">FULL STACK · AI</span></div><p>A multi-agent football match notification platform that emails and texts registered users with live results. Built a FastAPI backend on Neon PostgreSQL, used Gemini 1.5 Flash for match summaries, and deployed a decoupled React and FastAPI architecture.</p><div class="tag-list"><span>React</span><span>FastAPI</span><span>PostgreSQL</span><span>Gemini</span><span>Resend</span></div></div><div class="project-aside"><span class="project-stat">100+</span><span class="stat-label">registered users</span><span class="project-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></div></article>
+                    <article class="project-card"><div class="project-number">02</div><div class="project-body"><div class="project-heading"><h3>Q-BERT</h3><span class="project-type">NLP · CLASSIFICATION</span></div><p>A BERT-based text classification system that distinguishes normal text from threat content through a Flask REST API. Includes preprocessing and tokenization, with a quantum embedding module explored as an extension.</p><div class="tag-list"><span>Python</span><span>BERT</span><span>Flask</span><span>NLP</span></div></div><div class="project-aside"><a class="project-arrow" href="https://github.com/Sricharangardas/QuCrypt-NLP" target="_blank" rel="noopener noreferrer" aria-label="Q-BERT GitHub repository"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></article>
+                    <article class="project-card"><div class="project-number">03</div><div class="project-body"><div class="project-heading"><h3>SwitchLang</h3><span class="project-type">MULTILINGUAL · NLP</span></div><p>A multilingual interface for processing code-switched text. Uses an mBART-based NLP pipeline to work across more than 50 languages.</p><div class="tag-list"><span>Python</span><span>Flask</span><span>mBART</span><span>NLP</span></div></div><div class="project-aside"><a class="project-arrow" href="https://github.com/Sricharangardas/SwitchLang" target="_blank" rel="noopener noreferrer" aria-label="SwitchLang GitHub repository"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></article>
                 </div>
-                <div class="project-card" data-tilt data-tilt-max="2" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.1">
-                    <div class="project-content">
-                        <h3>SwitchLang AI</h3>
-                        <p>Built a multilingual NLP system to process code-switched text across multiple languages. Implemented language detection and translation using mBART models.</p>
-                        <div class="tech-stack">
-                            <span>Python</span><span>NLP</span><span>mBART</span>
-                        </div>
-                        <a href="https://github.com/Sricharangardas/SwitchLang" target="_blank" class="project-link">View Repository <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
-                </div>
-                <div class="project-card" data-tilt data-tilt-max="2" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.1">
-                    <div class="project-content">
-                        <h3>Library Management System</h3>
-                        <p>Developed a desktop-based application using Object-Oriented Programming in Java to manage book inventory, issue, and return operations. Implemented file handling for persistent data storage.</p>
-                        <div class="tech-stack">
-                            <span>Java</span><span>OOP</span><span>File Handling</span>
-                        </div>
-                        <a href="https://github.com/Sricharangardas/Library-Management-System" target="_blank" class="project-link">View Repository <i class="fa-solid fa-arrow-right"></i></a>
+                <p class="project-note"><i class="fa-brands fa-github"></i> More experiments and code on <a href="https://github.com/Sricharangardas" target="_blank" rel="noopener noreferrer">GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a></p>
+            </div>
+        </section>
 
-                    </div>
-                </div>
-                <div class="project-card" data-tilt data-tilt-max="2" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.1">
-                    <div class="project-content">
-                        <h3>ACE Esports</h3>
-                        <p>A web application built to manage esports tournaments and team registrations. Designed a user-friendly interface to streamline the competitive process.</p>
-                        <div class="tech-stack">
-                            <span>Web Tech</span><span>GitHub</span>
-                        </div>
-                        <a href="https://github.com/Sricharangardas/ACE-Esports" target="_blank" class="project-link">View Repository <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
-                </div>
-                <div class="project-card" data-tilt data-tilt-max="2" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.1">
-                    <div class="project-content">
-                        <h3>Movie Booking System</h3>
-                        <p>A desktop application created to simulate a movie theater ticket booking experience. Implemented functionalities for seat selection, scheduling, and billing.</p>
-                        <div class="tech-stack">
-                            <span>Java</span><span>OOP</span><span>GitHub</span>
-                        </div>
-                        <a href="https://github.com/Sricharangardas/Movie-booking-system" target="_blank" class="project-link">View Repository <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
+        <section id="skills" class="section section-ink">
+            <div class="container reveal"><div class="section-top"><div><p class="eyebrow">04 — TOOLKIT</p><h2 class="section-heading">Tools for the <span class="accent-text">job.</span></h2></div><span class="section-count">ALWAYS LEARNING</span></div>
+                <div class="skills-grid">
+                    <article class="skill-group"><span class="skill-icon"><i class="fa-solid fa-terminal"></i></span><h3>Programming</h3><p>Java, Python, C++, SQL</p></article>
+                    <article class="skill-group"><span class="skill-icon"><i class="fa-solid fa-cubes"></i></span><h3>Core CS</h3><p>Data structures &amp; algorithms, OOP, problem solving, complexity analysis</p></article>
+                    <article class="skill-group"><span class="skill-icon"><i class="fa-solid fa-server"></i></span><h3>Backend</h3><p>FastAPI, Flask, RESTful APIs</p></article>
+                    <article class="skill-group"><span class="skill-icon"><i class="fa-solid fa-laptop-code"></i></span><h3>Frontend</h3><p>HTML, CSS, JavaScript, React</p></article>
+                    <article class="skill-group"><span class="skill-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></span><h3>AI / ML</h3><p>Generative AI, agentic coding harnesses, RAG, NLP, BERT, embeddings</p></article>
+                    <article class="skill-group"><span class="skill-icon"><i class="fa-solid fa-database"></i></span><h3>Data &amp; workflow</h3><p>MySQL, PostgreSQL, ChromaDB, Git, GitHub, SDLC, Agile basics</p></article>
                 </div>
             </div>
+        </section>
 
-            <button class="carousel-btn next-btn"><i class="fa-solid fa-arrow-right"></i></button>
-        </div>
-    </section>
+        <section class="section section-paper achievement-section"><div class="container achievement reveal"><div><p class="eyebrow">A LITTLE CONSISTENCY GOES A LONG WAY</p><h2>Practice makes<br><span class="accent-text">better problem solvers.</span></h2></div><div class="achievement-number"><strong>860<span>+</span></strong><span>problems solved<br>on CodeChef</span></div></div></section>
 
-    <section id="certifications" class="bg-light">
-        <div class="container reveal">
-            <h2 class="section-title">Certifications</h2>
-            <div class="certifications-grid">
-                <div class="cert-card" data-tilt data-tilt-max="4" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.15">
-                    <div class="icon-wrapper"><i class="fa-solid fa-certificate"></i></div>
-                    <h3>Java Full Stack Development</h3>
-                    <p>Wipro Talent Next</p>
-                </div>
-                <div class="cert-card" data-tilt data-tilt-max="4" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.15">
-                    <div class="icon-wrapper"><i class="fa-solid fa-code-branch"></i></div>
-                    <h3>Git & GitHub</h3>
-                    <p>Code Chef</p>
-                </div>
-                <div class="cert-card" data-tilt data-tilt-max="4" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.15">
-                    <div class="icon-wrapper"><i class="fa-solid fa-brain"></i></div>
-                    <h3>AI-ML Virtual Internship</h3>
-                    <p>Google for Developers & AICTE</p>
-                </div>
-                <div class="cert-card" data-tilt data-tilt-max="4" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.15">
-                    <div class="icon-wrapper"><i class="fa-solid fa-robot"></i></div>
-                    <h3>Machine Learning</h3>
-                    <p>Code Chef</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" class="container reveal text-center">
-        <h2 class="section-title">Get In Touch</h2>
-        <div class="contact-box">
-            <p class="contact-text">I am currently looking for new opportunities. Whether you have a question or just want to connect, feel free to reach out!</p>
-            <div class="contact-info">
-                <p><i class="fa-solid fa-envelope"></i> sricharangardas65@gmail.com</p>
-                <p><i class="fa-solid fa-phone"></i> 9346341599</p>
-            </div>
-            <a href="mailto:sricharangardas65@gmail.com" class="btn btn-primary mt-4">Send an Email</a>
-        </div>
-    </section>
-
-    <footer>
-        <div class="container text-center">
-            <p>&copy; 2026 Sri Charan Gardasu. All rights reserved.</p>
-        </div>
-    </footer>
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+        <section id="contact" class="section contact-section"><div class="container contact-inner reveal"><p class="eyebrow">05 — CONTACT</p><h2>Have a good problem?<br><span class="accent-text">Let’s solve it.</span></h2><p>I’m open to software engineering opportunities and conversations about building useful things.</p><a class="button button-primary" href="mailto:sricharangardas65@gmail.com">sricharangardas65@gmail.com <i class="fa-solid fa-arrow-up-right-from-square"></i></a><div class="contact-details"><a href="tel:+919346341599"><i class="fa-solid fa-phone"></i> +91 93463 41599</a><a href="https://github.com/Sricharangardas" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a></div></div></section>
+    </main>
+    <footer><div class="container footer-inner"><a class="logo" href="#home">SC<span>.</span></a><span>© 2026 Sri Charan Gardasu</span><a href="#home">Back to top ↑</a></div></footer>
     <script src="script.js"></script>
 </body>
 </html>
